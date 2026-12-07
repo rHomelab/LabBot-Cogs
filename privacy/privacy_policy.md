@@ -1,6 +1,6 @@
 # LabBot Privacy Policy
 
-_Last updated: 2 November 2026_
+_Last updated: 9 November 2026_
 
 ## Who this covers
 
@@ -26,17 +26,18 @@ This policy explains what data the bot accesses through the Discord API, why, ho
 ### Data used for moderation & community features
 
 - **Moderation notes & warnings.** Moderators can record notes/warnings about a user. Each record contains the subject user's ID, the moderator-written text, the moderator's ID and name, and a timestamp. These are retained for ongoing moderation purposes.
+- **Name history.** LabBot stores previous Discord usernames, global display names and server nicknames alongside the member's Discord user ID so moderators can recognise members when reviewing moderation cases.
 - **Moderation case logs.** Moderation actions (e.g. timeouts, mutes, bans) are logged via Red's modlog and an extended mod-log cog, including the affected user's ID, the responsible moderator, a reason, and timestamps. When a message is deleted, its content may be logged to a moderator-only channel in Discord so moderators can review it for abuse, spam, or ban evasion.
 - **Role & onboarding state.** To assign roles and send welcomes correctly, we store lists of member IDs who have completed onboarding, who have already been welcomed, and temporarily the roles a member held while in our "timeout" state, so they can be restored afterwards.
 - **Purge exclusions.** User IDs that moderators have exempted from automated pruning of accounts that never verified.
 
 ### Message content
 
-LabBot uses Discord's Message Content intent to: scan messages for known phishing/scam links and remove them; enforce per-channel content rules (length, required/forbidden media, account/guild age); respond to configured keyword triggers; and process prefix commands. Message content is processed in real time and is **not** retained to build profiles. When a message is deleted, our moderation tooling may log its content to a moderator-only channel in Discord so moderators can review it for abuse, spam, or ban evasion. It is not stored outside Discord and is not used to profile you. We do not otherwise retain message content. We do **not** use message content to train machine-learning or AI models.
+LabBot uses Discord's Message Content intent to help moderators enforce channel rules, respond to configured keyword triggers, remove duplicate or matching messages from recent channel history, and other related moderation actions. When a message is deleted, our moderation tooling may log its content to a moderator-only channel in Discord so moderators can review it for abuse, spam, or ban evasion. It is not stored outside Discord and is not used to profile you. We do not otherwise retain message content. We do **not** use message content to train machine-learning or AI models.
 
 ### Presence & activity
 
-LabBot uses the Presence intent only to produce **anonymous, aggregate counts** (for example, how many members are online/idle/offline, or how many are playing/streaming/listening). These counts contain no usernames, user IDs, or any per-user information, and no individual's presence or activity is stored or profiled. They are displayed as community activity graphs that members can view at https://labbot.tiga.tech.
+LabBot uses the Presence intent to check which staff in the moderation channel are online or idle when a member runs `/emergency`. It also uses members' status, client platform, and activity type to produce community graphs at https://labbot.tiga.tech. We retain only server-wide counts for these graphs, without usernames or user IDs. We do not retain individual presence or activity histories.
 
 ## How your data is stored and secured
 
