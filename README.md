@@ -259,10 +259,18 @@ This cog allows users to display complex mathematical information using LaTeX re
 
 ### LabGuard
 
-This cog automatically kicks users for posting in a specific channel, or after acquiring a specific role.  
-Used to help fight spam bots and bot accounts.
+This cog bans users (purging recent messages) for posting in a specific channel, and kicks users who acquire a specific role.
+Used to help fight spam bots and bot accounts. Mods/admins are exempt by default (`/labguard exemptstaff`).
 
-`/labguard <settings>`
+Slash commands must be enabled first: `[p]slash enable labguard` then `[p]slash sync`.
+
+- `/labguard settings` - View current configuration.
+- `/labguard channel <channel>` / `/labguard role <role>` - Set the triggers.
+- `/labguard logchannel <channel>` - Set the log channel.
+- `/labguard purgewindow <hours>` - Hours of messages purged on ban (1-168).
+- `/labguard exemptstaff <true|false>` - Toggle mod/admin exemption.
+- `/labguard exempt add|remove <role>` - Exempt roles from the channel trigger.
+- `/labguard disable <channel|role>` - Clear a trigger.
 
 ### Letters
 
